@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-english-mythopoeic-tradition-innovation",
+  "title": "The Reconstituting Rain",
+  "tagline": "In a London dissolving into myth, a woman must decipher her grandfather's silent legacy before the past's quiet places are unmade forever.",
+  "target_words": 67873,
+  "actual_words": 67873,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Persistence of Memory",
+    "The Cartography of Myth",
+    "The Burden of Inheritance",
+    "The Unmaking of Reality"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Rain with a Memory",
+      "words": 5656
+    },
+    {
+      "ch": 2,
+      "title": "The Shadow-Fleeing Daimler",
+      "words": 5656
+    },
+    {
+      "ch": 3,
+      "title": "The Listening Silence",
+      "words": 5656
+    },
+    {
+      "ch": 4,
+      "title": "The Garden of Absent Light",
+      "words": 5656
+    },
+    {
+      "ch": 5,
+      "title": "The Seeping Wound",
+      "words": 5656
+    },
+    {
+      "ch": 6,
+      "title": "Lines Drawn in the Damp",
+      "words": 5656
+    },
+    {
+      "ch": 7,
+      "title": "The Interrogating Rain",
+      "words": 5656
+    },
+    {
+      "ch": 8,
+      "title": "The Axiomatic Silence",
+      "words": 5656
+    },
+    {
+      "ch": 9,
+      "title": "The Unmaking Grey",
+      "words": 5656
+    },
+    {
+      "ch": 10,
+      "title": "The Conductor's Vacuum",
+      "words": 5656
+    },
+    {
+      "ch": 11,
+      "title": "London's Feverish Symphony",
+      "words": 5656
+    },
+    {
+      "ch": 12,
+      "title": "The Reconstituting Rain",
+      "words": 5656
+    }
+  ]
+}
